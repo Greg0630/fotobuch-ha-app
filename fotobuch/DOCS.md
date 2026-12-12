@@ -25,5 +25,18 @@ Fritz!Box.
 ## Verbindung zum PC
 
 `token` ist der geheime Schlüssel, mit dem die Fotobuch-App am PC Fotos hochlädt. Eine lange
-zufällige Zeichenfolge eintragen und dieselbe einmal in der Fotobuch-App am PC angeben
-(kommt mit einer späteren Version).
+zufällige Zeichenfolge eintragen (mind. 24 Zeichen, z. B. vom Passwort-Manager erzeugt),
+speichern und die App neu starten.
+
+In der Fotobuch-App am PC: Projekt öffnen → Schritt **3. Am Handy prüfen (Pi)** → Adresse
+(`http://<HA-IP>:8766`) und dasselbe Token eintragen → **Speichern und testen** → **Auf den Pi
+schicken**. Das Token steht danach nur auf dem PC (`%APPDATA%\fotobuch\pi.json`).
+
+## Fehler
+
+| Meldung am PC | Lösung |
+|---|---|
+| „Pi nicht erreichbar“ | App gestartet? PC im Heimnetz bzw. im VPN? Port `8766` in der Adresse? |
+| „Token falsch“ | Token hier und am PC vergleichen (am PC „Zugang ändern“) |
+| „am Pi ist kein Token eingestellt“ | `token` hier setzen, speichern, App neu starten |
+| keine Mitteilung | `benachrichtigung` prüfen, **Test-Mitteilung senden** – der Grund steht in der App |
