@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.2.1
+
+- Anmeldeseite und App wieder mit richtigem Aussehen (Stildatei wurde nicht geladen).
+
 ## 0.2.0
 
 - Schnittstelle für die Fotobuch-App am PC: Fotos hochladen (nur Neues) und Entscheidungen
