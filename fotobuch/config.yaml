@@ -1,0 +1,29 @@
+name: Fotos prüfen
+version: "0.1.0"
+slug: fotobuch
+description: Urlaubsfotos am Handy prüfen (Prüf-App der Fotobuch-App)
+arch:
+  - aarch64
+  - amd64
+image: ghcr.io/greg0630/fotobuch-pruefserver
+startup: application
+boot: auto
+# SQLite sicher sichern: App während des Backups kurz anhalten.
+backup: cold
+# Mitteilungen ans Handy über den Benachrichtigungsdienst von Home Assistant.
+homeassistant_api: true
+ports:
+  8766/tcp: 8766
+ports_description:
+  8766/tcp: Prüf-App (nur im Heimnetz bzw. über das WireGuard der Fritz!Box)
+webui: http://[HOST]:[PORT:8766]/
+options:
+  passwort: ""
+  token: ""
+  benachrichtigung: ""
+  adresse: ""
+schema:
+  passwort: password?
+  token: password?
+  benachrichtigung: str?
+  adresse: url?
