@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.2.2
+
+- Abgleich mit dem PC robuster: Projekte mit gleichem Ordnernamen werden unterschieden,
+  keine Handy-Änderung geht verloren, alte „hoch“-Bilder werden aufgeräumt.
+- Falsche Passwörter bremsen nur das Gerät, das sie eingibt.
+
 ## 0.2.1
 
 - Anmeldeseite und App wieder mit richtigem Aussehen (Stildatei wurde nicht geladen).
