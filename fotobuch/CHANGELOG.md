@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.2.4
+
+- Aufgeräumt und etwas schneller (Datenbank im WAL-Modus), keine sichtbaren Änderungen.
+
 ## 0.2.3
 
 - Meldungen in der App werden wieder angezeigt (z. B. „Nicht gespeichert“, Test-Mitteilung).
