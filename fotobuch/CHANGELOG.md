@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.2.3
+
+- Meldungen in der App werden wieder angezeigt (z. B. „Nicht gespeichert“, Test-Mitteilung).
+- Geänderte Fotos erscheinen sofort statt erst nach einem Tag.
+
 ## 0.2.2
 
 - Abgleich mit dem PC robuster: Projekte mit gleichem Ordnernamen werden unterschieden,
