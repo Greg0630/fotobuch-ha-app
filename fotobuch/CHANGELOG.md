@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.3.0
+
+- Gleiche Prüfseite wie am PC: Reiter „Ohne Zeit“, Tag mit „anderes Datum …“, exakte Duplikate.
+- Stufe „Hoch“ heißt jetzt „Kräftig“; auf breiten Bildschirmen Bedienung in einer Seitenleiste.
+
 ## 0.2.4
 
 - Aufgeräumt und etwas schneller (Datenbank im WAL-Modus), keine sichtbaren Änderungen.
