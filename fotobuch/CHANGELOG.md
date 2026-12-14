@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.6.0
+
+- Neues Design der Prüfansicht (Teil 1): Foto größer mit Kopfzeile darüber, Werkzeug-Knöpfe Licht · Gerade · Zuschnitt · Vergleich, große runde Knöpfe für Weg und Behalten.
+
 ## 0.5.6
 
 - Hilfslinie zum Prüfen der Ausrichtung: Knopf „―“ vor ↺, Linie an den Stücken links/rechts hoch und runter ziehen.
