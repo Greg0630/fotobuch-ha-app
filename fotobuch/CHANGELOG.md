@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.6.4
+
+- Anmeldung: nach vielen Fehlversuchen sofort „zu viele Versuche“ statt langer Wartezeit
+- Kleinere Fehler beim Abholen und beim Hochladen neuer Pakete behoben
+
 ## 0.6.3
 
 - PC: Seitenleiste mit allen Werkzeugen dauerhaft sichtbar, Tastenkürzel, Filmstreifen unter dem Bild
