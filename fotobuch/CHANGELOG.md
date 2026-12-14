@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.3.1
+
+- Knopf „Test-Mitteilung“ entfernt; kann eine Mitteilung nicht gesendet werden, steht der Grund im Protokoll.
+
 ## 0.3.0
 
 - Gleiche Prüfseite wie am PC: Reiter „Ohne Zeit“, Tag mit „anderes Datum …“, exakte Duplikate.

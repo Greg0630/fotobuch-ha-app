@@ -20,7 +20,7 @@ Fritz!Box.
 2. Hier unter **Konfiguration** bei `benachrichtigung` eintragen (mit oder ohne `notify.`).
 3. Bei `adresse` die Adresse der App eintragen, z. B. `http://192.168.178.99:8766` –
    ein Tipp auf die Mitteilung öffnet sie dann.
-4. Speichern, App neu starten, in der App unten **Test-Mitteilung senden** antippen.
+4. Speichern, App neu starten. Die erste Mitteilung kommt, sobald der PC Fotos schickt.
 
 ## Verbindung zum PC
 
@@ -39,4 +39,4 @@ schicken**. Das Token steht danach nur auf dem PC (`%APPDATA%\fotobuch\pi.json`)
 | „Pi nicht erreichbar“ | App gestartet? PC im Heimnetz bzw. im VPN? Port `8766` in der Adresse? |
 | „Token falsch“ | Token hier und am PC vergleichen (am PC „Zugang ändern“) |
 | „am Pi ist kein Token eingestellt“ | `token` hier setzen, speichern, App neu starten |
-| keine Mitteilung | `benachrichtigung` prüfen, **Test-Mitteilung senden** – der Grund steht in der App |
+| keine Mitteilung | `benachrichtigung` prüfen – der Grund steht im **Protokoll** der App |
