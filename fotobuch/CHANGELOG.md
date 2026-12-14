@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.5.5
+
+- Favoriten entfernt (Stern und Taste F). Früher markierte Fotos bleiben ausgewählt.
+
 ## 0.5.4
 
 - Zuschneiden: Knopf „Ganzes Bild“ entfernt (Zuschnitt löschen mit ✕ in der Zeile).
