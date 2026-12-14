@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.5.3
+
+- Zuschneiden am Handy: Rahmen hält Abstand zum Bildschirmrand (dort löste Ziehen die Zurück-Geste aus).
+- Drehen von Hand: 0° wird übersprungen (vorher sprang „Gerade“ dort auf „aus“), schnelles Tippen verliert keine Schritte, Hinweis „Drehung wird berechnet …“ statt „Kräftig“.
+
 ## 0.5.1
 
 - Zuschneiden: Rahmen bleibt erhalten, wenn das Speichern scheitert; schmaler Rahmen lässt sich an beiden Kanten ziehen.
