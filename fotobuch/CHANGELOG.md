@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.5.6
+
+- Hilfslinie zum Prüfen der Ausrichtung: Knopf „―“ vor ↺, Linie an den Stücken links/rechts hoch und runter ziehen.
+
 ## 0.5.5
 
 - Favoriten entfernt (Stern und Taste F). Früher markierte Fotos bleiben ausgewählt.
