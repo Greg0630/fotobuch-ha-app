@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.5.4
+
+- Zuschneiden: Knopf „Ganzes Bild“ entfernt (Zuschnitt löschen mit ✕ in der Zeile).
+
 ## 0.5.3
 
 - Zuschneiden am Handy: Rahmen hält Abstand zum Bildschirmrand (dort löste Ziehen die Zurück-Geste aus).
