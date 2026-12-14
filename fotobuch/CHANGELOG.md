@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.5.1
+
+- Zuschneiden: Rahmen bleibt erhalten, wenn das Speichern scheitert; schmaler Rahmen lässt sich an beiden Kanten ziehen.
+- Fotos ohne Uhrzeit stehen am Ende des gewählten Tages.
+
 ## 0.5.0
 
 - Zoomen: zwei Finger oder Doppeltipp (am PC Mausrad oder Doppelklick).
