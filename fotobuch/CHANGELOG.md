@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.4.0
+
+- Fotos von Hand gerade drehen (↺ / ↻ in 0,5°-Schritten).
+- Aufnahmedatum oben im Einzelbild.
+- Wischen geht in Aufnahme-Reihenfolge.
+
 ## 0.3.1
 
 - Knopf „Test-Mitteilung“ entfernt; kann eine Mitteilung nicht gesendet werden, steht der Grund im Protokoll.
