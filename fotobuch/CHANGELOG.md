@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.6.2
+
+- Zuschneiden am Handy mit eigener Fläche (Abbrechen, Fertig, Zuschnitt entfernen) und Anzeige „% des Bildes“
+- Vergleich zeigt Original und Bearbeitung nebeneinander bzw. übereinander
+
 ## 0.6.1
 
 - Neues Design (Teil 2): Licht mit drei Vorschaubildern, Gerade mit Skala zum Ziehen, Aus · Auto · Von Hand und Hilfslinie.
