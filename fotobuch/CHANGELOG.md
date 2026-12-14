@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.6.3
+
+- PC: Seitenleiste mit allen Werkzeugen dauerhaft sichtbar, Tastenkürzel, Filmstreifen unter dem Bild
+
 ## 0.6.2
 
 - Zuschneiden am Handy mit eigener Fläche (Abbrechen, Fertig, Zuschnitt entfernen) und Anzeige „% des Bildes“
