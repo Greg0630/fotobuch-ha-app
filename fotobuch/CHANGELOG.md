@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.5.0
+
+- Zoomen: zwei Finger oder Doppeltipp (am PC Mausrad oder Doppelklick).
+- Zuschneiden: ✂ Zuschneiden, Rahmen frei ziehen; der Export übernimmt den Ausschnitt.
+
 ## 0.4.0
 
 - Fotos von Hand gerade drehen (↺ / ↻ in 0,5°-Schritten).
