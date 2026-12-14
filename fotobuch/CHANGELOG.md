@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.6.1
+
+- Neues Design (Teil 2): Licht mit drei Vorschaubildern, Gerade mit Skala zum Ziehen, Aus · Auto · Von Hand und Hilfslinie.
+
 ## 0.6.0
 
 - Neues Design der Prüfansicht (Teil 1): Foto größer mit Kopfzeile darüber, Werkzeug-Knöpfe Licht · Gerade · Zuschnitt · Vergleich, große runde Knöpfe für Weg und Behalten.
