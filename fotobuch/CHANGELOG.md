@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.1
+
+- Neues Design (Teil 2): Knöpfe „Nicht nehmen“ und „Ins Album“, aktiv ist der, der gilt; Grund steht über den Knöpfen; Album-Leiste zeigt, was vom Tag ins Album kommt
+
 ## 0.7.0
 
 - Neues Design „Album wächst“ (Teil 1): Farben in Meerblau, eigene Schrift, Leiste mit den Reisetagen (Fortschritt je Tag, Tipp springt zum Tag), Datum und Position im Tag unter dem Foto, Werkzeug-Knöpfe mit Text
