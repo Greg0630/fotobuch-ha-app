@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.10
+
+- Abgleich mit dem PC nur im Heimnetz, nicht über eine Internet-Adresse (Cloudflare Tunnel)
+
 ## 0.7.9
 
 - Als WebApp nutzbar (über HTTPS, z. B. fotos.pibuddy.de): Symbol, Vollbild, Herunterladen ins Teilen-Menü
