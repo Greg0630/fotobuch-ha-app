@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.6
+
+- Aufnahmeort: kleine Stecknadel hinter dem Datum (nur bei GPS), Tippen zeigt den Ort und „In Karte öffnen“. Braucht ein neues Paket vom PC („Auf den Pi schicken“)
+- Herunterladen: Pfeil oben lädt das Foto so wie gewählt (Licht, Gerade, Zuschnitt), 1600 px, mit Aufnahmezeit und GPS
+
 ## 0.7.4
 
 - Reisetage nach Datum sortiert; Sendedatum bei WhatsApp-Fotos wieder sichtbar; Übersicht springt nicht mehr nach oben
