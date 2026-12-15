@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.8
+
+- Zuschneiden: Ecken auch bei Hochformat greifbar; etwas Abstand unter den Reisetagen
+
 ## 0.7.7
 
 - Querformat-Fotos am Handy ohne Leerraum: Datum und Werkzeuge direkt unter dem Foto
