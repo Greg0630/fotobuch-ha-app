@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.3
+
+- Neues Design (Teil 3): Werkzeuge als helle Fläche; Übersicht mit Albumseite je Reisetag (was ins Album kommt, was nicht, was noch zu prüfen ist)
+
 ## 0.7.2
 
 - Datum unter dem Foto passt zum Reisetag; bei offenem Werkzeug steht „Im Album“ / „Nicht im Album“ auf dem Foto; kleinere Korrekturen
