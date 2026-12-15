@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.4
+
+- Reisetage nach Datum sortiert; Sendedatum bei WhatsApp-Fotos wieder sichtbar; Übersicht springt nicht mehr nach oben
+
 ## 0.7.3
 
 - Neues Design (Teil 3): Werkzeuge als helle Fläche; Übersicht mit Albumseite je Reisetag (was ins Album kommt, was nicht, was noch zu prüfen ist)
