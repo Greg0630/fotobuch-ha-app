@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.0
+
+- Neues Design „Album wächst“ (Teil 1): Farben in Meerblau, eigene Schrift, Leiste mit den Reisetagen (Fortschritt je Tag, Tipp springt zum Tag), Datum und Position im Tag unter dem Foto, Werkzeug-Knöpfe mit Text
+
 ## 0.6.4
 
 - Anmeldung: nach vielen Fehlversuchen sofort „zu viele Versuche“ statt langer Wartezeit
