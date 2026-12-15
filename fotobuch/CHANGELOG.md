@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.9
+
+- Als WebApp nutzbar (über HTTPS, z. B. fotos.pibuddy.de): Symbol, Vollbild, Herunterladen ins Teilen-Menü
+
 ## 0.7.8
 
 - Zuschneiden: Ecken auch bei Hochformat greifbar; etwas Abstand unter den Reisetagen
