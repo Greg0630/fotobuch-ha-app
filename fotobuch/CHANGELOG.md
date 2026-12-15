@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.2
+
+- Datum unter dem Foto passt zum Reisetag; bei offenem Werkzeug steht „Im Album“ / „Nicht im Album“ auf dem Foto; kleinere Korrekturen
+
 ## 0.7.1
 
 - Neues Design (Teil 2): Knöpfe „Nicht nehmen“ und „Ins Album“, aktiv ist der, der gilt; Grund steht über den Knöpfen; Album-Leiste zeigt, was vom Tag ins Album kommt
