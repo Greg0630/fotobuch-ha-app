@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.7
+
+- Querformat-Fotos am Handy ohne Leerraum: Datum und Werkzeuge direkt unter dem Foto
+
 ## 0.7.6
 
 - Aufnahmeort: kleine Stecknadel hinter dem Datum (nur bei GPS), Tippen zeigt den Ort und „In Karte öffnen“. Braucht ein neues Paket vom PC („Auf den Pi schicken“)
