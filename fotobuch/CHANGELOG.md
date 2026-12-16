@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.17
+
+- Anmeldung: zusätzliche Gesamtbremse gegen Passwort-Raten
+- ✕ in den Werkzeugen stellt den Vorschlag wieder her, statt ihn als Wahl zu speichern
+- Ortsnamen auch nahe den Polen
+
 ## 0.7.16
 
 - Werkzeug-Fenster neu: oben ✕ (verwerfen), Wert, ✓ (übernehmen); weniger Knöpfe
