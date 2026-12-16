@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.13
+
+- Anmeldung über die Internet-Adresse: Fehlversuche bremsen nur den, der sie macht, nicht alle
+
 ## 0.7.12
 
 - Ort steht ohne Stecknadel immer unter dem Datum (bei Fotos mit GPS)
