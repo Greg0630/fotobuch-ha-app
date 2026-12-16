@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.7.12
+
+- Ort steht ohne Stecknadel immer unter dem Datum (bei Fotos mit GPS)
+- Album-Kasten und Werkzeug-Flächen in ruhigem „Tiefsee“ statt Weiß
+- Album-Leiste zeigt alle Fotos des Tags: nicht genommene blass, aktuelles mit weißem Ring; Zähler „N Fotos ausgewählt“
+- Aus einem Filter der Übersicht (z. B. Aussortiert, Ähnliche) geöffnet: Blättern bleibt in dieser Liste
+
 ## 0.7.11
 
 - Handy: Knöpfe Licht, Gerade, Zuschnitt, Vergleich fest direkt über dem Album
