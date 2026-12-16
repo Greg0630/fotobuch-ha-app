@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.16
+
+- Werkzeug-Fenster neu: oben ✕ (verwerfen), Wert, ✓ (übernehmen); weniger Knöpfe
+- Fenster gleiten von unten herein und hinaus
+- Leiste am unteren Rand in Album-Farbe
+
 ## 0.7.15
 
 - Neu: Wärme (kühler bis wärmer) im Licht-Werkzeug
