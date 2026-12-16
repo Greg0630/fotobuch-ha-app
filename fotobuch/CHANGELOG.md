@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.19
+
+- Überschrift „Album vom …“ entfernt
+- Werkzeug-Fenster sind alle gleich hoch, Foto und Datum springen nicht mehr
+
 ## 0.7.18
 
 - Fotos, die nicht im Album sind, haben einen roten Rahmen
