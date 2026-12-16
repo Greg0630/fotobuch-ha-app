@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.20
+
+- Anmeldung: Geräte, die schon angemeldet waren, werden bei einem Ansturm Fremder nicht mehr ausgesperrt
+
 ## 0.7.19
 
 - Überschrift „Album vom …“ entfernt
