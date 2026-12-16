@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.11
+
+- Handy: Knöpfe Licht, Gerade, Zuschnitt, Vergleich fest direkt über dem Album
+
 ## 0.7.10
 
 - Abgleich mit dem PC nur im Heimnetz, nicht über eine Internet-Adresse (Cloudflare Tunnel)
