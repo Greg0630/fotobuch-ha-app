@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.7.15
+
+- Neu: Wärme (kühler bis wärmer) im Licht-Werkzeug
+- Hilfslinie geht mit „Fertig“ bei Gerade aus
+- Zuschnitt: Anzeige „% des Bildes“ unter dem Foto
+- Knopf „Vorschlag“ im Foto entfernt
+
 ## 0.7.14
 
 - Projektliste und Anmeldung im neuen Meerblau-Design

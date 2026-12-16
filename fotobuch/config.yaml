@@ -1,5 +1,5 @@
 name: Fotos prüfen
-version: "0.7.14"
+version: "0.7.15"
 slug: fotobuch
 description: Urlaubsfotos am Handy prüfen (Prüf-App der Fotobuch-App)
 arch:
