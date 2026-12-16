@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.14
+
+- Projektliste und Anmeldung im neuen Meerblau-Design
+- Filter-Chips der Übersicht: ohne Scroll-Linie, mit mehr Luft, aktiver Filter mit ✕ zum Beenden
+
 ## 0.7.13
 
 - Anmeldung über die Internet-Adresse: Fehlversuche bremsen nur den, der sie macht, nicht alle
