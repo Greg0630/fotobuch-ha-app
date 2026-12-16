@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.18
+
+- Fotos, die nicht im Album sind, haben einen roten Rahmen
+
 ## 0.7.17
 
 - Anmeldung: zusätzliche Gesamtbremse gegen Passwort-Raten
