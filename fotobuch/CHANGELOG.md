@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.22
+
+- ✕ und ✓ wieder oben in den Ecken der Fenster
+- Knöpfe Licht, Gerade, Zuschnitt werden beim Antippen nicht mehr eingefärbt
+
 ## 0.7.21
 
 - Stern: Knopf oben rechts auf dem Foto, Foto kommt ins Album, Filter „★ Mit Stern“
