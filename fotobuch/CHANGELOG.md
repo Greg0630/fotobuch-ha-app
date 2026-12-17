@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.7.23
+
+- Fenster rutscht beim Fotowechsel nicht mehr nach unten
+- Vorschau „Kräftig“ zeigt kein altes Foto mehr, kein eckiger Kasten beim Antippen
+- Fertig geprüftes Projekt öffnet beim zuletzt gezeigten Foto
+- Stern: bleibt nicht an aussortierten Fotos hängen
+- Anmeldung: strengere Bremse für unbekannte Geräte
+
 ## 0.7.22
 
 - ✕ und ✓ wieder oben in den Ecken der Fenster
