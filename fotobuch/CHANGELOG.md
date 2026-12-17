@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.25
+
+- Wisch-Animation: neues Foto gleitet sauber herein statt zu verblassen
+
 ## 0.7.24
 
 - Wischen mit Animation: Foto folgt dem Finger
