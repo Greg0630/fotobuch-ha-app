@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.27
+
+- Wärme wie Google Fotos: stufenloser Regler von kühler bis wärmer, Weiß bleibt weiß
+- Bisher gewählte Wärme-Stufen werden übernommen (±30 / ±60)
+
 ## 0.7.26
 
 - Wischen wie eine Galerie: altes und neues Foto gleiten gemeinsam nebeneinander
