@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.21
+
+- Stern: Knopf oben rechts auf dem Foto, Foto kommt ins Album, Filter „★ Mit Stern“
+- Werkzeug-Fenster: Inhalt sitzt tiefer
+- PC hält Handy und PC von selbst synchron
+
 ## 0.7.20
 
 - Anmeldung: Geräte, die schon angemeldet waren, werden bei einem Ansturm Fremder nicht mehr ausgesperrt
