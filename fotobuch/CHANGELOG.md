@@ -1,5 +1,14 @@
 # Änderungen
 
+## 0.7.24
+
+- Wischen mit Animation: Foto folgt dem Finger
+- Projektliste zeigt, von wann bis wann Fotos da sind
+- Zähler „x / y“ oben links auf dem Foto statt Datum darunter
+- Aussortierte Fotos verblassen statt roter Rahmen
+- „Halten = Original“ steht jetzt als Hinweis im Vergleich
+- Interne Aufräumarbeiten und kleine Fehler behoben
+
 ## 0.7.23
 
 - Fenster rutscht beim Fotowechsel nicht mehr nach unten
