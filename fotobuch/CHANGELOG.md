@@ -1,5 +1,9 @@
 # Änderungen
 
+## 0.7.26
+
+- Wischen wie eine Galerie: altes und neues Foto gleiten gemeinsam nebeneinander
+
 ## 0.7.25
 
 - Wisch-Animation: neues Foto gleitet sauber herein statt zu verblassen
