@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.28
+
+- Projekte in der Liste löschen: „⋯“ an der Projekt-Karte, mit Rückfrage
+- Warnt, wenn Entscheidungen noch nicht am PC abgeholt sind
+- Gelöschte Projekte legt der PC nicht still wieder an
+
 ## 0.7.27
 
 - Wärme wie Google Fotos: stufenloser Regler von kühler bis wärmer, Weiß bleibt weiß
