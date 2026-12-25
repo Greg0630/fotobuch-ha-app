@@ -24,19 +24,25 @@ Fritz!Box.
 
 ## Verbindung zum PC
 
-`token` ist der geheime Schlüssel, mit dem die Fotobuch-App am PC Fotos hochlädt. Eine lange
-zufällige Zeichenfolge eintragen (mind. 24 Zeichen, z. B. vom Passwort-Manager erzeugt),
-speichern und die App neu starten.
+In der Fotobuch-App am PC: Projekt öffnen → bei „Fotos prüfen“ unten **Einrichten** (später
+**Zugang ändern**). Der PC sucht diese App im Heimnetz → **Mit Pi verbinden**. Am PC steht ein
+4-stelliger Code. Am Handy hier die Projektliste öffnen: Die Frage **„PC verbinden?“** zeigt
+denselben Code → **Verbinden** (gilt 2 Minuten). Fertig – der PC schickt die Fotos.
 
-In der Fotobuch-App am PC: Projekt öffnen → Schritt **3. Am Handy prüfen (Pi)** → Adresse
-(`http://<HA-IP>:8766`) und dasselbe Token eintragen → **Speichern und testen** → **Auf den Pi
-schicken**. Das Token steht danach nur auf dem PC (`%APPDATA%\fotobuch\pi.json`).
+Dabei entsteht ein eigener Schlüssel für diesen PC. Er steht nur auf dem PC
+(`%APPDATA%\fotobuch\pi.json`); die App merkt sich nur eine Prüfsumme davon.
+
+**Von Hand** (falls der PC die App nicht findet): `token` hier auf eine lange zufällige Zeichenfolge
+setzen (mind. 24 Zeichen, z. B. vom Passwort-Manager), speichern, App neu starten. Am PC **Von Hand
+einrichten**: Adresse (`http://<HA-IP>:8766`) und dasselbe Token → **Speichern und testen**.
+Sonst `token` leer lassen.
 
 ## Fehler
 
 | Meldung am PC | Lösung |
 |---|---|
 | „Pi nicht erreichbar“ | App gestartet? PC im Heimnetz bzw. im VPN? Port `8766` in der Adresse? |
-| „Token falsch“ | Token hier und am PC vergleichen (am PC „Zugang ändern“) |
-| „am Pi ist kein Token eingestellt“ | `token` hier setzen, speichern, App neu starten |
+| „Kein Pi im Heimnetz gefunden“ | App gestartet? PC im selben Netz? Sonst **Von Hand einrichten** |
+| „Token falsch“ / „PC nicht verbunden“ | am PC **Zugang ändern** → **Mit Pi verbinden** |
+| keine Frage „PC verbinden?“ | Projektliste der App öffnen (nicht ein Projekt); die Frage gilt 2 Minuten |
 | keine Mitteilung | `benachrichtigung` prüfen – der Grund steht im **Protokoll** der App |

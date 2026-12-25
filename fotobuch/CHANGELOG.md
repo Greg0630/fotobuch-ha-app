@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.29
+
+- PC verbinden ohne Token: Der PC findet die App selbst, am Handy den Code bestätigen
+- Anmeldung: Fehlversuche über das Internet sperren neue Geräte im Heimnetz nicht mehr aus
+
 ## 0.7.28
 
 - Projekte in der Liste löschen: „⋯“ an der Projekt-Karte, mit Rückfrage
