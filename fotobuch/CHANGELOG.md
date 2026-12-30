@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.31
+
+- Übersicht: springt nicht mehr ins Foto zurück, wenn die Wärme noch gespeichert wird
+- Anmeldeseite in der Schrift der App
+- Unter der Haube aufgeräumt
+
 ## 0.7.30
 
 - Viele kleine Fehler behoben, vor allem auf der Prüfseite: schnelles Tippen, Wischen und Zuschneiden
