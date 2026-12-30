@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.7.30
+
+- Viele kleine Fehler behoben, vor allem auf der Prüfseite: schnelles Tippen, Wischen und Zuschneiden
+- Lädt ein Foto nicht, kommt eine Meldung und ein neuer Versuch
+- PC verbinden: höchstens 5 Anfragen je Minute
+- Abgebrochenes erstes Hochladen wird nach 7 Tagen aufgeräumt
+
 ## 0.7.29
 
 - PC verbinden ohne Token: Der PC findet die App selbst, am Handy den Code bestätigen
