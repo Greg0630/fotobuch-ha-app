@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.33
+
+- Cover-Prompt für das Fotobuch: „⋯“ an der Projekt-Karte schreibt einen Prompt für das Umschlagbild
+- Reiseziel, Zeitraum und Stationen aus den Fotos vorgeschlagen, 15 wechselnde Stile, Karte auf Wunsch
+- „Projekt löschen“ steht jetzt im selben Menü
+
 ## 0.7.31
 
 - Übersicht: springt nicht mehr ins Foto zurück, wenn die Wärme noch gespeichert wird
