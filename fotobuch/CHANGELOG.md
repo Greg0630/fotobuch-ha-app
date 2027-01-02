@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.37
+
+- Cover-Prompt: „Herbst und Winter“ teilt das Bild nicht mehr in eine warme und eine kalte Hälfte
+- Jahreszeit soll an den Motiven erkennbar sein, nicht nur an den Farben
+- Landschaft soll ohne Kante über die Bildmitte laufen
+
 ## 0.7.36
 
 - Cover-Prompt: sechs neue Aufbauten: Leinen mit Prägung, nur Schrift, Farbflächen, feine Linienzeichnung, Reisetagebuch und Magazin-Cover
