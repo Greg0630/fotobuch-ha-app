@@ -1,5 +1,13 @@
 # Änderungen
 
+## 0.7.35
+
+- Cover-Prompt: Ein Foto vom Abreiseort lässt die Stationen am Ziel nicht mehr verschwinden
+- Nach einem Netzfehler bleibt immer die neueste Eingabe erhalten
+- Umbenannte und doppelte Stationen stehen richtig im Prompt
+- Leerer Titel zeigt an, was stattdessen aufs Cover kommt
+- Kopieren klappt in Safari auch direkt nach einer Eingabe
+
 ## 0.7.34
 
 - Cover-Prompt: sechs Aufbauten statt immer nur Landschaft, z. B. Luftbild, großes Motiv, Muster oder Landkarte
