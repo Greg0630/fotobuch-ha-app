@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.7.34
+
+- Cover-Prompt: sechs Aufbauten statt immer nur Landschaft, z. B. Luftbild, großes Motiv, Muster oder Landkarte
+- Aufbau und Stil über Beispielbilder auswählen
+- „Ton der Texte“ für die Sprüche, die Gemini selbst ergänzt
+- „Viele kleine Motive“: zweiter Prompt für einen sanften Verlauf
+
 ## 0.7.33
 
 - Cover-Prompt für das Fotobuch: „⋯“ an der Projekt-Karte schreibt einen Prompt für das Umschlagbild
