@@ -1,5 +1,12 @@
 # Änderungen
 
+## 0.7.38
+
+- Cover-Prompt: Schnell getippte Eingaben gehen beim Verlassen der Seite nicht mehr verloren
+- Landschaft: Bäume und Wolken sollen nicht mehr in die Fotofläche ragen
+- Magazin-Cover: Jahreszeit ändert nur die Texte, kein zusätzlicher Spruch neben dem eigenen Text
+- Zwei Orte mit gleichem Namen bleiben auf der Karte zwei Stationen
+
 ## 0.7.37
 
 - Cover-Prompt: „Herbst und Winter“ teilt das Bild nicht mehr in eine warme und eine kalte Hälfte
