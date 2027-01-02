@@ -1,5 +1,11 @@
 # Änderungen
 
+## 0.7.39
+
+- Cover-Prompt: Feld „Das war besonders“ für eigene Stichworte zur Reise, z. B. Traktor, Ponys, Lagerfeuer
+- „Etwas stimmt nicht?“: fertige Korrekturbitten für denselben Gemini-Chat, per Tipp kopiert
+- Text für den Buchrücken zum Kopieren, bei allen Büchern gleich aufgebaut
+
 ## 0.7.38
 
 - Cover-Prompt: Schnell getippte Eingaben gehen beim Verlassen der Seite nicht mehr verloren
