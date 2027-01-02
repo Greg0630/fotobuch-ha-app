@@ -1,5 +1,10 @@
 # Änderungen
 
+## 0.7.36
+
+- Cover-Prompt: sechs neue Aufbauten: Leinen mit Prägung, nur Schrift, Farbflächen, feine Linienzeichnung, Reisetagebuch und Magazin-Cover
+- Neue Auswahl „Jahreszeit“, z. B. für Herbst- und Winteralben
+
 ## 0.7.35
 
 - Cover-Prompt: Ein Foto vom Abreiseort lässt die Stationen am Ziel nicht mehr verschwinden
